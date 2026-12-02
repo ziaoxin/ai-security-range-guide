@@ -1,0 +1,136 @@
+Provisioning started: 2026-12-02T10:31:52+08:00
+Kernel: Linux NNIT-PF4K5N5P 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+OS: Ubuntu 26.04 LTS
+
+===== STEP: apt-update =====
+Hit:1 http://archive.ubuntu.com/ubuntu resolute InRelease
+Hit:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+===== RESULT: rc=0 =====
+
+===== STEP: apt-install-base =====
+Reading package lists...
+Building dependency tree...
+Reading state information...
+ca-certificates is already the newest version (20261130ubuntu0.26.04.1).
+curl is already the newest version (8.18.0-1ubuntu2.8).
+wget is already the newest version (1.25.0-2ubuntu4.4).
+git is already the newest version (1:2.53.0-1ubuntu1.2).
+jq is already the newest version (1.8.1-4ubuntu2.1).
+unzip is already the newest version (6.0-29ubuntu1).
+xz-utils is already the newest version (5.8.3-1ubuntu0.1).
+vim-tiny is already the newest version (2:9.1.2141-1ubuntu4.10).
+tree is already the newest version (2.3.1-1).
+zstd is already the newest version (1.5.7+dfsg-3).
+build-essential is already the newest version (12.12ubuntu2.26.04.2).
+pkg-config is already the newest version (2.5.1-4).
+libssl-dev is already the newest version (3.5.5-1ubuntu3.7).
+libffi-dev is already the newest version (3.5.2-4).
+python3 is already the newest version (3.14.3-0ubuntu2).
+python3-pip is already the newest version (25.1.1+dfsg-1ubuntu2).
+python3-venv is already the newest version (3.14.3-0ubuntu2).
+python3-dev is already the newest version (3.14.3-0ubuntu2).
+iputils-ping is already the newest version (3:20250605-1ubuntu1).
+net-tools is already the newest version (2.10-2ubuntu1).
+openssh-client is already the newest version (1:10.2p1-2ubuntu3.8).
+gnupg is already the newest version (2.4.8-4ubuntu3.1).
+sudo is already the newest version (1.9.17p2-1ubuntu3.2).
+htop is already the newest version (3.4.1-5build2).
+procps is already the newest version (2:4.0.4-9ubuntu1).
+Solving dependencies...
+0 upgraded, 0 newly installed, 0 to remove and 173 not upgraded.
+===== RESULT: rc=0 =====
+
+===== STEP: add-sudo =====
+===== RESULT: rc=0 =====
+
+===== STEP: apt-install-docker =====
+Reading package lists...
+Building dependency tree...
+Reading state information...
+docker.io is already the newest version (29.1.3-0ubuntu4.1).
+docker-compose-v2 is already the newest version (2.40.3+ds1-0ubuntu1).
+Solving dependencies...
+0 upgraded, 0 newly installed, 0 to remove and 173 not upgraded.
+===== RESULT: rc=0 =====
+
+===== STEP: docker-group =====
+===== RESULT: rc=0 =====
+
+===== STEP: docker-service-enable =====
+===== RESULT: rc=0 =====
+
+===== STEP: docker-version =====
+Client:
+ Version:           29.1.3
+ API version:       1.52
+ Go version:        go1.24.13
+ Git commit:        29.1.3-0ubuntu4.1
+ Built:             Wed Apr 29 16:40:20 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          29.1.3
+  API version:      1.52 (minimum version 1.44)
+  Go version:       go1.24.13
+  Git commit:       29.1.3-0ubuntu4.1
+  Built:            Wed Apr 29 16:40:20 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          2.2.2
+  GitCommit:        
+ runc:
+  Version:          1.4.0-0ubuntu1
+  GitCommit:        
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        
+===== RESULT: rc=0 =====
+
+===== STEP: docker-compose-version =====
+Docker Compose version 2.40.3+ds1-0ubuntu1
+===== RESULT: rc=0 =====
+
+===== STEP: python-venv =====
+===== RESULT: rc=0 =====
+
+===== STEP: pip-upgrade =====
+Requirement already satisfied: pip in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (26.3)
+Requirement already satisfied: setuptools in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (84.2.1)
+Requirement already satisfied: wheel in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (0.48.0)
+Requirement already satisfied: packaging>=24.0 in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (from wheel) (26.4)
+===== RESULT: rc=0 =====
+
+===== STEP: pip-core =====
+Requirement already satisfied: requests in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (2.34.2)
+Requirement already satisfied: pyyaml in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (6.0.4)
+Requirement already satisfied: charset_normalizer<4,>=2 in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (from requests) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (from requests) (3.20)
+Requirement already satisfied: urllib3<3,>=1.26 in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (from requests) (2.8.0)
+Requirement already satisfied: certifi>=2023.5.7 in /home/ranger/ai-pentest/.venv/lib/python3.14/site-packages (from requests) (2026.11.20)
+===== RESULT: rc=0 =====
+ollama binary already installed
+
+===== STEP: ollama-service-enable =====
+===== RESULT: rc=0 =====
+
+===== STEP: ollama-service-start =====
+Created symlink '/etc/systemd/system/default.target.wants/ollama.service' ΓåÆ '/etc/systemd/system/ollama.service'.
+===== RESULT: rc=0 =====
+
+===== STEP: ollama-check =====
+ollama version is 0.40.19
+===== RESULT: rc=0 =====
+
+===== STEP: ollama-list =====
+NAME    ID    SIZE    MODIFIED 
+===== RESULT: rc=0 =====
+
+Provisioning finished: 2026-12-02T10:31:58+08:00
+Log: /var/log/aisec-provision.log
+/root/provision-ubuntu.sh: line 98: $'\r': command not found

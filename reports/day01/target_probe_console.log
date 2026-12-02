@@ -1,0 +1,8 @@
+O1 200 https://portswigger.net/web-security/llm-attacks
+O2 200 https://gandalf.lakera.ai
+O3 200 https://crucible.dreadnode.io
+O4 200 https://hackaprompt.com
+O5 200 https://aivillage.org
+O6 200 https://owasp.org/
+O7 error https://github.com/AISecurityConsortium/AIGoat
+saved: /home/ranger/ai-pentest/reports/day01/target_probe.json

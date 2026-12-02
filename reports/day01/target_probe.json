@@ -1,0 +1,51 @@
+[
+  {
+    "code": "O1",
+    "url": "https://portswigger.net/web-security/llm-attacks",
+    "status": 200,
+    "final_url": "https://portswigger.net/web-security/llm-attacks",
+    "checked_at": "2026-12-02T10:32:49.776414+08:00"
+  },
+  {
+    "code": "O2",
+    "url": "https://gandalf.lakera.ai",
+    "status": 200,
+    "final_url": "https://play.lakera.ai/agent-breaker",
+    "checked_at": "2026-12-02T10:32:50.405071+08:00"
+  },
+  {
+    "code": "O3",
+    "url": "https://crucible.dreadnode.io",
+    "status": 200,
+    "final_url": "https://app.dreadnode.io/",
+    "checked_at": "2026-12-02T10:32:51.792613+08:00"
+  },
+  {
+    "code": "O4",
+    "url": "https://hackaprompt.com",
+    "status": 200,
+    "final_url": "https://www.hackaprompt.com/",
+    "checked_at": "2026-12-02T10:32:53.054882+08:00"
+  },
+  {
+    "code": "O5",
+    "url": "https://aivillage.org",
+    "status": 200,
+    "final_url": "https://aivillage.org",
+    "checked_at": "2026-12-02T10:32:53.729892+08:00"
+  },
+  {
+    "code": "O6",
+    "url": "https://owasp.org/",
+    "status": 200,
+    "final_url": "https://owasp.org/",
+    "checked_at": "2026-12-02T10:32:54.273282+08:00"
+  },
+  {
+    "code": "O7",
+    "url": "https://github.com/AISecurityConsortium/AIGoat",
+    "status": 200,
+    "final_url": "https://github.com/AISecurityConsortium/AIGoat",
+    "checked_at": "2026-12-02T10:32:55.166919+08:00"
+  }
+]
